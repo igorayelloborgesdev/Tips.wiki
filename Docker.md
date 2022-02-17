@@ -1,0 +1,28 @@
+Docker commands
+
+Remove all containers - (Remover todos os containers)
+docker rm -f $(docker ps -a -q)
+
+List all containers - (Listar todos os containers)
+docker ps -a
+
+Remover container - (Remove container)
+docker rm -f sqlUserDB
+
+Anexa um conatainer - (Attach container)
+docker attach sqlUserDB
+
+Inicializa um container - (Start container)
+docker start -i 0772b5a00dee
+
+Identificar ip - (Get ip)
+docker-machine ip default
+
+Logs
+docker logs 2e739ebc41b9
+
+Reiniciar container - (Restart container)
+docker restart sql1
+
+Criar container banco de dados - (Create sql server container)
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Password-1234" -p 1433:1433 --name accounting -h accounting -d mcr.microsoft.com/mssql/server:2017-lates
