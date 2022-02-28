@@ -1,5 +1,7 @@
 Docker commands
 
+Exemplo de acesso local - http://192.168.99.100:8025/
+
 Remove all containers - (Remover todos os containers)
 docker rm -f $(docker ps -a -q)
 
