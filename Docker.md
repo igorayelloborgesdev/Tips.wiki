@@ -28,6 +28,7 @@ Criar container banco de dados - (Create sql server container)
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Password-1234" -p 1433:1433 --name accounting -h accounting -d mcr.microsoft.com/mssql/server:2017-lates
 
 Listar imagens
+
 docker image ls
 
 ### Imagem servidor SMTP
