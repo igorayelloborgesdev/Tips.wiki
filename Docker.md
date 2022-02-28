@@ -27,5 +27,5 @@ docker restart sql1
 Criar container banco de dados - (Create sql server container)
 docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Password-1234" -p 1433:1433 --name accounting -h accounting -d mcr.microsoft.com/mssql/server:2017-lates
 
-# Imagem servidor SMTP
+### Imagem servidor SMTP
 docker pull bytemark/smtp
