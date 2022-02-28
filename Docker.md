@@ -33,6 +33,8 @@ docker image ls
 Parar container
 docker stop mail
 
+logs docker logs mail
+
 ### Imagem servidor SMTP
 docker pull bytemark/smtp
 docker run --restart always --name mail -e RELAY_HOST=smtp.accounting.com -e RELAY_PORT=587 -e RELAY_USERNAME=igor@accounting.com -e RELAY_PASSWORD=teste12345 -d bytemark/smtp
