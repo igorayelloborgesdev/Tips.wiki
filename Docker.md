@@ -48,3 +48,6 @@ docker-machine ls
 
 Criar máquina virtual
 docker-machine create vm
+
+Download Docker toolbox
+https://github.com/docker-archive/toolbox/releases
