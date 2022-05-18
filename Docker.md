@@ -39,3 +39,6 @@ logs docker logs mail
 
 Remover imagem
 docker image rm cd5c77c3bcd8
+
+Listar imagens
+docker image ls
