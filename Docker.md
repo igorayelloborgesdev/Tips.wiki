@@ -42,3 +42,9 @@ docker image rm cd5c77c3bcd8
 
 Listar imagens
 docker image ls
+
+Listar máquinas virtuais
+docker-machine ls
+
+Criar máquina virtual
+docker-machine create vm
