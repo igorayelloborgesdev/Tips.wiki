@@ -54,3 +54,6 @@ https://github.com/docker-archive/toolbox/releases
 
 Acessar Docker host
 docker-machine ssh vm
+
+Iniciar Máquina Virtual
+docker-machine start vm
