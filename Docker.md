@@ -51,3 +51,6 @@ docker-machine create vm
 
 Download Docker toolbox
 https://github.com/docker-archive/toolbox/releases
+
+Acessar Docker host
+docker-machine ssh vm
