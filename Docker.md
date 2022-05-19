@@ -59,3 +59,6 @@ docker-machine ssh vm
 
 Iniciar Máquina Virtual
 docker-machine start vm
+
+Selecionar máquina virtual
+eval "$(docker-machine env <NOME DA VM>)"
