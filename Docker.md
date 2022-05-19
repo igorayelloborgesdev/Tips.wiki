@@ -62,3 +62,7 @@ docker-machine start vm
 
 Selecionar máquina virtual
 eval "$(docker-machine env <NOME DA VM>)"
+
+### Imagens
+SQL Server 2017: docker pull mcr.microsoft.com/mssql/server:2017-latest
+ELK: docker pull sebp/elk
