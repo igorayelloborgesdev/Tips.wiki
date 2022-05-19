@@ -1,4 +1,6 @@
-Docker commands
+Docker commands 
+
+**Sempre executar no Docker Quickstart Terminal**
 
 Exemplo de acesso local - http://192.168.99.100:8025/
 
