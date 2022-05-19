@@ -29,7 +29,10 @@ Reiniciar container - (Restart container)
 docker restart sql1
 
 Criar container banco de dados - (Create sql server container)
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Password-1234" -p 1433:1433 --name accounting -h accounting -d mcr.microsoft.com/mssql/server:2017-lates
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Password-1234" -p 1433:1433 --name accounting -h accounting -d mcr.microsoft.com/mssql/server:2017-latest
+
+Criar container ELK
+sudo docker run -p 5601:5601 -p 9200:9200 -p 5044:5044 -it --name elk sebp/elk
 
 Listar imagens
 docker image ls
