@@ -77,3 +77,8 @@ sudo sysctl -w vm.max_map_count=262144
 ### Imagens
 SQL Server 2017: docker pull mcr.microsoft.com/mssql/server:2017-latest
 ELK: docker pull sebp/elk
+
+### Redirecionar porta
+
+Virtual Box clique em configurações > Rede > Redirecionamento de portas
+![image](https://user-images.githubusercontent.com/25869626/169192297-c3268313-f220-4d70-a0dd-f74290172433.png)
