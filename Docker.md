@@ -66,6 +66,11 @@ docker-machine stop vm
 Selecionar máquina virtual
 eval "$(docker-machine env <NOME DA VM>)"
 
+Aumentar max_map_count para elk
+docker-machine create -d virtualbox --virtualbox-cpu-count=2 --virtualbox-memory=2048 --virtualbox-disk-size=50000 default
+docker-machine ssh
+sudo sysctl -w vm.max_map_count=262144
+
 ### Imagens
 SQL Server 2017: docker pull mcr.microsoft.com/mssql/server:2017-latest
 ELK: docker pull sebp/elk
