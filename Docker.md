@@ -69,7 +69,10 @@ docker-machine stop vm
 Selecionar máquina virtual
 eval "$(docker-machine env <NOME DA VM>)"
 
-Remover máquina virtua
+Criar máquina virtual
+docker-machine create --driver virtualbox vm
+
+Remover máquina virtual
 docker-machine rm default
 
 Aumentar max_map_count para elk
