@@ -69,6 +69,9 @@ docker-machine stop vm
 Selecionar máquina virtual
 eval "$(docker-machine env <NOME DA VM>)"
 
+Remover máquina virtua
+docker-machine rm default
+
 Aumentar max_map_count para elk
 docker-machine create -d virtualbox --virtualbox-cpu-count=2 --virtualbox-memory=2048 --virtualbox-disk-size=50000 default
 docker-machine ssh
