@@ -82,6 +82,7 @@ sudo sysctl -w vm.max_map_count=262144
 
 ### Imagens
 SQL Server 2017: docker pull mcr.microsoft.com/mssql/server:2017-latest
+
 ELK: docker pull sebp/elk
 
 ### Redirecionar porta
