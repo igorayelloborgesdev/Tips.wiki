@@ -97,3 +97,5 @@ Virtual Box clique em configurações > Rede > Redirecionamento de portas
 troque a regra de direcionamento
 ![image](https://user-images.githubusercontent.com/25869626/169192387-7305ea87-7fb8-4df7-8d49-45d4d8d91975.png)
 
+### RabbitMQ
+http://192.168.99.100:15672/
