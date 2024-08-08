@@ -22,3 +22,4 @@ services:
 
 # FastAPI
 https://github.com/hellocoder2020/fastapi-demo-3/tree/main
+https://fastapi.tiangolo.com/deployment/docker/#package-requirements
