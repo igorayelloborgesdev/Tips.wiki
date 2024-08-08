@@ -23,3 +23,38 @@ services:
 # FastAPI
 https://github.com/hellocoder2020/fastapi-demo-3/tree/main
 https://fastapi.tiangolo.com/deployment/docker/#package-requirements
+
+![image](https://github.com/user-attachments/assets/2256bb16-dcdd-4ae5-aef2-72944f611b9d)
+
+docker-compose.yml
+version: '3'
+services: 
+    core_api:
+        build: .
+        container_name: "core-api-container"
+        ports: 
+            - "8000:15400"
+        volumes: 
+            - ./app/:/app
+
+dockerfile
+FROM python:3.7
+RUN pip3 install fastapi uvicorn
+COPY ./app /app
+CMD [ "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "15400" ]
+
+main.py
+from typing import Union
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def read_root():
+    return {"Hello": "World"}
+
+
+@app.get("/items/{item_id}")
+def read_item(item_id: int, q: Union[str, None] = None):
+    return {"item_id": item_id, "q": q}
