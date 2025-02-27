@@ -62,3 +62,6 @@ def read_item(item_id: int, q: Union[str, None] = None):
 Acesso
 http://localhost:8000/
 http://localhost:8000/docs
+
+Build do container no terminal
+docker-compose up --build
