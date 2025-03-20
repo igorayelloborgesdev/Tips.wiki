@@ -125,6 +125,7 @@ docker volumes prune
 docker system df
 
 ### Reduzir tamanho
+diskpart
 select vdisk file="C:\Users\<Nome Usuário>\AppData\Local\Docker\wsl\data\ext4.vhdx"
 detach vdisk
 compact vdisk
