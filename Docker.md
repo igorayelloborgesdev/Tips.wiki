@@ -99,3 +99,33 @@ troque a regra de direcionamento
 
 ### RabbitMQ
 http://192.168.99.100:15672/
+
+
+###Caminho WSL Docker
+C:\Users\<username>\AppData\Local\Docker\wsl\data
+
+docker-compose down
+docker-compose up --build -d
+
+###Instalar banco de dados SQL SERVER
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Your_password123" -p 1433:1433 --name sqlserver -d mcr.microsoft.com/mssql/server
+
+###REINICIAR CONATINER
+docker stop fastapi
+docker rm fastapi
+docker build -t fastapi-app .
+docker run --name fastapi --link sqlserver:sqlserver -p 80:80 -d fastapi-app
+
+###Limpeza de cache
+docker system prune -a
+
+###Remover volumes não utilizados
+docker volumes prune
+
+###Monitorar o espaço usado por imagens e contêineres
+docker system df
+
+###Reduzir tamanho
+select vdisk file="C:\Users\<Nome Usuário>\AppData\Local\Docker\wsl\data\ext4.vhdx"
+detach vdisk
+compact vdisk
