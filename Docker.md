@@ -101,7 +101,7 @@ troque a regra de direcionamento
 http://192.168.99.100:15672/
 
 
-###Caminho WSL Docker
+### Caminho WSL Docker
 C:\Users\<username>\AppData\Local\Docker\wsl\data
 
 docker-compose down
