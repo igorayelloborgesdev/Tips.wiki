@@ -129,3 +129,6 @@ diskpart
 select vdisk file="C:\Users\<Nome Usuário>\AppData\Local\Docker\wsl\data\ext4.vhdx"
 detach vdisk
 compact vdisk
+
+Excluir arquivos na pasta
+C:\Users\<Usuário>\AppData\Local\Temp
