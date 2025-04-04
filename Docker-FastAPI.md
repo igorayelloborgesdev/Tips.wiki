@@ -59,7 +59,6 @@ Para debugar uma aplicação FastAPI no VSCode enquanto ela está rodando em um 
 
 Para incluir seu script de automação no `Dockerfile`, você pode adicioná-lo como um arquivo independente e copiá-lo para dentro da imagem usando a instrução `COPY`. Abaixo está uma versão atualizada do seu `Dockerfile` que inclui o script `build_and_run.sh`:
 
-### Passos:
 1. Crie um arquivo de script chamado `build_and_run.sh` no mesmo diretório que o `Dockerfile` com os comandos que você quer executar:
 
 ```bash
