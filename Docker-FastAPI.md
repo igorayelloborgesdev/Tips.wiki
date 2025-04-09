@@ -112,3 +112,21 @@ CMD ["/app/build_and_run.sh"]
 ```
 
 No entanto, lembre-se de que scripts como esses geralmente são executados no ambiente do **host**, fora do container, especialmente porque envolvem comandos Docker (`docker build`, `docker run`) que não são projetados para serem executados dentro de um container. Portanto, usar o script no host pode ser uma abordagem mais prática.
+
+###Debugar e acessar banco de dados em container externo
+
+.Alterar o docker compose
+docker network connect back_gemini_gemini_network sqlserver
+docker ps
+docker network ps
+docker exec -it back_gemini-fastapi-app-1 bash
+apt-get update && apt-get install -y telnet
+telnet sqlserver 1433
+
+Resumo dos Passos Corretos:
+
+docker-compose -f docker-compose.debug.yml up --build -d
+docker-compose -f docker-compose.debug.yml up -d (para criar a rede e iniciar a API)
+docker network connect gemini_network sqlserver (para conectar o container existente à rede)
+docker exec -it <nome_do_container_fastapi> bash (para entrar na API)
+telnet sqlserver 1433 (para testar a conexão)
