@@ -113,7 +113,7 @@ CMD ["/app/build_and_run.sh"]
 
 No entanto, lembre-se de que scripts como esses geralmente são executados no ambiente do **host**, fora do container, especialmente porque envolvem comandos Docker (`docker build`, `docker run`) que não são projetados para serem executados dentro de um container. Portanto, usar o script no host pode ser uma abordagem mais prática.
 
-###Debugar e acessar banco de dados em container externo
+# Debugar e acessar banco de dados em container externo
 
 .Alterar o docker compose
 docker network connect back_gemini_gemini_network sqlserver
