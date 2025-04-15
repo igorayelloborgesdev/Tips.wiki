@@ -127,6 +127,7 @@ Resumo dos Passos Corretos:
 
 * docker-compose -f docker-compose.debug.yml up --build -d
 * docker-compose -f docker-compose.debug.yml up -d (para criar a rede e iniciar a API)
+* docker network create metaai_network (criar rede Docker)
 * docker network connect gemini_network sqlserver (para conectar o container existente à rede)
 * docker exec -it <nome_do_container_fastapi> bash (para entrar na API)
 * telnet sqlserver 1433 (para testar a conexão)
