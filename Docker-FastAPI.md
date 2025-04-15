@@ -132,3 +132,10 @@ Resumo dos Passos Corretos:
 * docker network connect gemini_network sqlserver (para conectar o container existente à rede)
 * docker exec -it <nome_do_container_fastapi> bash (para entrar na API)
 * telnet sqlserver 1433 (para testar a conexão)
+
+Criar rede
+
+* docker network create minha-rede
+* docker network connect back_metaai_metaai_network sqlserver
+* docker network connect back_metaai_metaai_network back_metaai-fastapi-app-1
+* docker exec -it back_metaai-fastapi-app-1 ping sqlserver
