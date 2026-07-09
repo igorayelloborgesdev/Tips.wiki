@@ -132,3 +132,13 @@ compact vdisk
 
 Excluir arquivos na pasta
 C:\Users\<Usuário>\AppData\Local\Temp
+
+### Limpar cache
+
+C:\Users\igor8\AppData\Local\Docker\wsl\data
+
+### Rodar script Docker Python
+
+docker run --rm python:3.12 python --version
+
+docker run --rm -v ${PWD}:/app -w /app python:3.12 python estudo.py
