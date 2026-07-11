@@ -142,3 +142,17 @@ C:\Users\igor8\AppData\Local\Docker\wsl\data
 docker run --rm python:3.12 python --version
 
 docker run --rm -v ${PWD}:/app -w /app python:3.12 python estudo.py
+
+### Rodar Docker com Jupyter Notebook
+
+docker run --rm -p 8888:8888 -v ${PWD}:/app -w /app python:3.12 bash -c "pip install jupyter && jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root"
+
+## Copiar o token para acessar o ambiente
+
+ To access the server, open this file in a browser:
+        file:///root/.local/share/jupyter/runtime/jpserver-1-open.html
+    Or copy and paste one of these URLs:
+        http://c86568221ba9:8888/tree?token=c963aa896bc29a8605a1b729246a3219449df41e21ae936b
+        http://127.0.0.1:8888/tree?token=c963aa896bc29a8605a1b729246a3219449df41e21ae936b
+    The server is listening on all interfaces, so any hostname or IP of this machine will work.
+[I 2026-07-11 21:18:21.512 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
