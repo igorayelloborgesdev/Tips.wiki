@@ -3,6 +3,20 @@
 docker pull mcr.microsoft.com/mssql/server:2022-latest
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -e "MSSQL_PID=Developer" -p 1433:1433 --name sqlserver -d mcr.microsoft.com/mssql/server:2022-latest
 
+OU
+
+# Step 1: Pull the SQL Server image
+docker pull mcr.microsoft.com/mssql/server:2022-latest
+
+# Step 2: Run the container
+docker run -e "ACCEPT_EULA=Y" `
+           -e "MSSQL_SA_PASSWORD=P@ssw0rd!" `
+           -e "MSSQL_PID=Developer" `
+           -p 1433:1433 `
+           --name sqlserver `
+           -d mcr.microsoft.com/mssql/server:2022-latest
+
+
 # Conectar com o SQL Server no VS Code
 
 Pressione Ctrl+Shift+P e digite MS SQL: Connect.
