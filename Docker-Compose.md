@@ -65,3 +65,7 @@ http://localhost:8000/docs
 
 Build do container no terminal
 docker-compose up --build
+
+# Executar o Compose
+
+docker compose -f docker-compose.debug.yml up -d --build
