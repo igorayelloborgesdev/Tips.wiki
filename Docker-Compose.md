@@ -66,6 +66,7 @@ http://localhost:8000/docs
 Build do container no terminal
 docker-compose up --build
 
-# Executar o Compose
+# Executar o Compose e conectar com a rede
 
 docker compose -f docker-compose.debug.yml up -d --build
+docker network connect back_assetsindicators_network sqlserver
