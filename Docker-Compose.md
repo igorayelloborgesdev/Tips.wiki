@@ -70,3 +70,17 @@ docker-compose up --build
 
 docker compose -f docker-compose.debug.yml up -d --build
 docker network connect back_assetsindicators_network sqlserver
+
+docker compose -f docker-compose.debug.yml up -d --build
+
+Conecte o VS Code
+
+No VS Code:
+
+Run and Debug → selecione:
+
+Debug FastAPI - Docker
+
+Depois pressione:
+
+F5
